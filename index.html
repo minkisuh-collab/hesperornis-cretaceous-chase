@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hesperornis: A Cretaceous Chase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Caveat:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+
+    <!-- Restart button (shown on death) -->
+    <button id="returnBtn" class="ui-btn hidden">↺ Return</button>
+
+    <!-- Loading / hint overlay -->
+    <div id="hint" class="hint">Loading the Cretaceous seas…</div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
